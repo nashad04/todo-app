@@ -18,5 +18,5 @@ A full-stack todo application with Django REST API, React, and PostgreSQL.
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/nashad04/Todo-Application>
    cd todo-app
